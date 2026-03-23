@@ -1,0 +1,17 @@
+﻿# Android/Gradle
+.gradle/
+build/
+.cxx/
+.kotlin/
+temp_aar/
+local.properties
+*.aar
+*.apk
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Env
+.env
